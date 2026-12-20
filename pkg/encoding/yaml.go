@@ -7,7 +7,7 @@ import (
 	"io"
 
 	"github.com/suzuki-shunsuke/go-convmap/convmap"
-	"gopkg.in/yaml.v3"
+	"go.yaml.in/yaml/v4"
 )
 
 type yamlUnmarshaler struct{}

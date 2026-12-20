@@ -19,8 +19,8 @@ require (
 	github.com/suzuki-shunsuke/urfave-cli-v3-util v0.2.4
 	github.com/tmccombs/hcl2json v0.6.9
 	github.com/urfave/cli/v3 v3.15.2
+	go.yaml.in/yaml/v4 v4.0.0
 	golang.org/x/oauth2 v0.38.0
-	gopkg.in/yaml.v3 v3.0.1
 )
 
 require (
